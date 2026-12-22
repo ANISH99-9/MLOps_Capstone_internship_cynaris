@@ -1,0 +1,3 @@
+run_id,model,n_train,n_test,n_features,accuracy,precision,recall,f1_score,roc_auc
+9c06b84f1e954439bc5cb64ea4f6aced,LogisticRegression,455,114,30,0.9825,0.9861,0.9861,0.9861,0.9954
+9cd9cc5e6fc348dfac7b8c7b07814b5c,RandomForest,455,114,30,0.9561,0.9589,0.9722,0.9655,0.9937
