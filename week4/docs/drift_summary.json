@@ -1,0 +1,12 @@
+{
+  "n_reference_rows": 569,
+  "n_current_rows": 150,
+  "n_features_checked": 34,
+  "n_drifted_features": 7,
+  "share_drifted_features": 0.2059,
+  "dataset_drift_detected": false,
+  "drift_share_threshold": 0.3,
+  "retraining_required": false,
+  "report_html": "docs\\drift_report.html",
+  "next_action": "No retraining needed"
+}
