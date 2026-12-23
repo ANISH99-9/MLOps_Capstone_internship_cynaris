@@ -1,0 +1,5 @@
+model_name,metric_name,score,date
+LogisticRegression_Baseline,accuracy,0.9737,2026-12-23
+RandomForestClassifier,accuracy,0.9561,2026-12-23
+GradientBoostingClassifier,accuracy,0.9649,2026-12-23
+DecisionTreeClassifier_d5,accuracy,0.9386,2026-12-23
