@@ -1,0 +1,12 @@
+model_name,metric_name,score,date
+LogisticRegression_Baseline,accuracy,0.9737,2026-12-23
+RandomForestClassifier,accuracy,0.9561,2026-12-23
+GradientBoostingClassifier,accuracy,0.9649,2026-12-23
+DecisionTreeClassifier_d5,accuracy,0.9386,2026-12-23
+BestModel_CV5,cv5_accuracy_mean,0.9719,2026-12-23
+BestModel_CV5,cv5_precision_mean,0.968,2026-12-23
+BestModel_CV5,cv5_recall_mean,0.9888,2026-12-23
+BestModel_CV5,cv5_f1_mean,0.978,2026-12-23
+BestModel_CV5,cv5_roc_auc_mean,0.9962,2026-12-23
+TunedModel_RandomizedSearch,cv5_roc_auc,0.9957,2026-12-23
+TunedModel_RandomizedSearch,test_accuracy,0.9649,2026-12-23
