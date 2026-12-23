@@ -1,0 +1,606 @@
+order_id,order_date,city,category,payment_mode,unit_price_inr,quantity,discount_pct,customer_rating
+IND-10001,2026-06-03,Mumbai,Home & Kitchen,Net Banking,4267.8,1,0.1,4.4
+IND-10002,2026-05-04,Ahmedabad,Books,Credit Card,1189.86,3,0.2,3.1
+IND-10003,2026-05-02,Kolkata,Books,UPI,,4,0.05,4.6
+IND-10004,2026-04-06,Chennai,Electronics,Debit Card,33129.58,3,0.05,4.9
+IND-10005,2026-01-05,Chennai,Books,UPI,1452.17,2,0.15,4.1
+IND-10006,2026-03-11,Jaipur,Home & Kitchen,Debit Card,6734.24,5,0.05,4.4
+IND-10007,2026-05-12,Mumbai,Apparel,Credit Card,3967.21,2,0.1,4.4
+IND-10008,2026-05-27,Kolkata,Home & Kitchen,UPI,1324.24,4,0.05,5.0
+IND-10009,2026-04-11,Bengaluru,Beauty,UPI,2264.14,3,0.0,3.6
+IND-10010,2026-05-08,Mumbai,Beauty,Debit Card,1460.24,1,0.1,
+IND-10011,2026-01-04,Pune,Beauty,UPI,1771.04,3,0.0,3.9
+IND-10012,2026-03-26,Kochi,Groceries,Net Banking,1490.91,1,0.0,4.0
+IND-10013,2026-04-02,Ahmedabad,Books,Debit Card,1460.76,5,0.1,3.2
+IND-10014,2026-06-10,Ahmedabad,Groceries,Debit Card,2168.39,4,0.1,4.1
+IND-10015,2026-02-25,Ahmedabad,Books,UPI,574.7,2,0.15,2.8
+IND-10016,2026-02-11,Ahmedabad,Home & Kitchen,Debit Card,6343.4,3,0.0,4.8
+IND-10017,2026-03-05,Pune,Apparel,Cash on Delivery,3499.93,4,0.0,3.4
+IND-10018,2026-01-31,Delhi,Apparel,UPI,1885.97,2,0.2,2.9
+IND-10019,2026-04-11,Jaipur,Electronics,UPI,7764.47,2,0.0,3.0
+IND-10020,2026-04-26,Chennai,Electronics,UPI,4240.25,3,0.0,3.3
+IND-10021,2026-05-25,Pune,Groceries,UPI,1743.55,2,0.0,3.4
+IND-10022,2026-06-24,Hyderabad,Groceries,Debit Card,1153.88,4,0.05,2.9
+IND-10023,2026-01-14,Delhi,Electronics,UPI,44385.46,1,0.15,3.4
+IND-10024,2026-02-14,Kochi,Groceries,Credit Card,1103.2,5,0.1,3.2
+IND-10025,2026-02-24,Ahmedabad,Home & Kitchen,UPI,8321.13,2,0.1,3.6
+IND-10026,2026-02-14,Kolkata,Apparel,UPI,2146.3,3,0.0,3.6
+IND-10027,2026-05-29,Chennai,Groceries,UPI,1777.05,1,0.05,3.5
+IND-10028,2026-01-26,Jaipur,Groceries,Net Banking,323.88,2,0.05,3.5
+IND-10029,2026-01-06,Pune,Home & Kitchen,Credit Card,4899.24,4,0.0,3.0
+IND-10030,2026-06-04,Chennai,Groceries,UPI,1794.22,2,0.0,2.9
+IND-10031,2026-06-23,Chennai,Books,Debit Card,1402.11,1,0.0,3.2
+IND-10032,2026-02-10,Bengaluru,Apparel,UPI,3790.33,3,0.0,4.5
+IND-10033,2026-03-01,Mumbai,Groceries,UPI,225.79,1,0.05,5.0
+IND-10034,2026-04-01,Pune,Groceries,UPI,914.04,2,0.1,4.8
+IND-10035,2026-04-05,Jaipur,Apparel,Cash on Delivery,694.79,3,0.0,3.9
+IND-10036,2026-06-28,Mumbai,Books,Debit Card,342.07,3,0.05,4.0
+IND-10037,2026-03-14,Jaipur,Apparel,Credit Card,3201.22,4,0.1,3.5
+IND-10038,2026-01-03,Jaipur,Apparel,UPI,3353.03,4,0.1,4.5
+IND-10039,2026-03-18,Bengaluru,Books,UPI,1205.84,5,0.15,4.5
+IND-10040,2026-04-11,Kolkata,Beauty,Credit Card,2630.01,1,0.05,4.7
+IND-10041,2026-04-04,Delhi,Books,UPI,1161.26,2,0.15,4.8
+IND-10042,2026-04-03,Ahmedabad,Beauty,Cash on Delivery,2452.4,1,0.0,3.8
+IND-10043,2026-06-16,Ahmedabad,Beauty,Debit Card,384.65,1,0.05,4.5
+IND-10044,2026-05-26,Hyderabad,Groceries,UPI,630.8,2,0.0,4.6
+IND-10045,2026-02-15,Mumbai,Books,Debit Card,1008.47,3,0.05,3.5
+IND-10046,2026-03-05,Kochi,Apparel,Cash on Delivery,3932.5,5,0.05,4.8
+IND-10047,2026-05-01,Chennai,Groceries,UPI,159.23,4,0.0,3.0
+IND-10048,2026-03-15,Jaipur,Home & Kitchen,Credit Card,4568.5,4,0.1,5.0
+IND-10049,2026-03-19,Kolkata,Beauty,Cash on Delivery,2112.54,4,0.0,4.5
+IND-10050,2026-01-31,Ahmedabad,Beauty,UPI,331.42,1,0.0,3.0
+IND-10051,2026-02-15,Ahmedabad,Groceries,Net Banking,972.78,5,0.0,4.2
+IND-10052,2026-05-14,Delhi,Home & Kitchen,UPI,7654.64,5,0.05,2.9
+IND-10053,2026-06-01,Hyderabad,Apparel,Credit Card,3186.45,1,0.0,4.5
+IND-10054,2026-05-22,Chennai,Books,Debit Card,508.96,3,0.05,4.6
+IND-10055,2026-02-25,Chennai,Home & Kitchen,Credit Card,7307.53,5,0.0,4.1
+IND-10056,2026-01-25,Mumbai,Home & Kitchen,Credit Card,3219.05,3,0.1,4.7
+IND-10057,2026-01-29,Pune,Books,Credit Card,1309.35,5,0.2,3.0
+IND-10058,2026-03-12,Delhi,Home & Kitchen,UPI,2821.44,5,0.05,3.4
+IND-10059,2026-04-04,Ahmedabad,Electronics,UPI,27588.61,3,0.1,3.7
+IND-10060,2026-06-10,Kolkata,Apparel,UPI,2087.76,1,0.15,2.9
+IND-10061,2026-06-11,Kochi,Apparel,Credit Card,1599.3,2,0.2,3.8
+IND-10062,2026-01-01,Ahmedabad,Books,UPI,1352.52,2,0.1,3.4
+IND-10063,2026-05-08,Hyderabad,Electronics,UPI,10472.73,3,0.15,3.7
+IND-10064,2026-02-23,Kochi,Apparel,Net Banking,839.25,3,0.15,3.7
+IND-10065,2026-02-05,Chennai,Home & Kitchen,UPI,3169.61,3,0.1,4.7
+IND-10066,2026-04-10,Hyderabad,Books,UPI,1132.93,1,0.05,3.4
+IND-10067,2026-01-07,Kochi,Home & Kitchen,UPI,6940.2,2,0.0,4.8
+IND-10068,2026-03-02,Hyderabad,Beauty,UPI,2996.54,4,0.0,3.7
+IND-10069,2026-04-10,Mumbai,Beauty,Debit Card,1065.0,1,0.05,3.5
+IND-10070,2026-02-18,Chennai,Electronics,UPI,19837.53,2,0.05,3.9
+IND-10071,2026-04-17,Ahmedabad,Beauty,UPI,626.26,5,0.05,3.7
+IND-10072,2026-03-24,Delhi,Home & Kitchen,Cash on Delivery,5056.46,1,0.05,3.4
+IND-10073,2026-05-24,Chennai,Home & Kitchen,Debit Card,8480.4,3,0.05,3.9
+IND-10074,2026-02-02,Delhi,Electronics,Debit Card,32287.44,2,0.15,3.1
+IND-10075,2026-01-11,Kolkata,Home & Kitchen,Net Banking,5221.22,1,0.0,3.6
+IND-10076,2026-04-06,Chennai,Books,Cash on Delivery,710.08,3,0.0,4.0
+IND-10077,2026-02-16,Hyderabad,Home & Kitchen,UPI,7813.92,3,0.1,3.7
+IND-10078,2026-05-08,Bengaluru,Electronics,Credit Card,,1,0.15,4.6
+IND-10079,2026-01-17,Pune,Home & Kitchen,Credit Card,1488.37,1,0.2,3.4
+IND-10080,2026-04-14,Kolkata,Beauty,UPI,1254.79,1,0.15,4.9
+IND-10081,2026-06-28,Kochi,Books,UPI,287.32,4,0.15,4.5
+IND-10082,2026-01-17,Chennai,Electronics,UPI,11084.11,5,0.0,4.9
+IND-10083,2026-02-24,Delhi,Beauty,Credit Card,298.59,1,0.05,4.6
+IND-10084,2026-06-01,Jaipur,Beauty,Debit Card,1496.52,2,0.0,3.1
+IND-10085,2026-04-07,Kolkata,Apparel,Debit Card,3038.16,2,0.1,4.0
+IND-10086,2026-02-01,Ahmedabad,Books,UPI,646.28,2,0.2,3.2
+IND-10087,2026-02-08,Mumbai,Groceries,UPI,1011.78,2,0.0,4.6
+IND-10088,2026-05-18,Hyderabad,Home & Kitchen,UPI,8169.6,1,0.05,4.1
+IND-10089,2026-06-04,Ahmedabad,Groceries,Credit Card,1691.52,3,0.0,3.4
+IND-10090,2026-03-06,Jaipur,Books,Cash on Delivery,903.11,2,0.0,4.8
+IND-10091,2026-03-27,Chennai,Beauty,Net Banking,1032.49,2,0.0,3.1
+IND-10092,2026-05-21,Jaipur,Books,Cash on Delivery,1366.1,2,0.0,4.0
+IND-10093,2026-02-01,Jaipur,Beauty,Net Banking,896.52,5,0.2,4.4
+IND-10094,2026-02-07,Hyderabad,Beauty,Cash on Delivery,1144.69,4,0.05,2.9
+IND-10095,2026-05-20,Jaipur,Electronics,UPI,41135.25,3,0.15,4.1
+IND-10096,2026-02-03,Bengaluru,Apparel,UPI,2618.17,2,0.1,4.6
+IND-10097,2026-05-19,Bengaluru,Books,UPI,1165.01,5,0.0,2.9
+IND-10098,2026-03-31,Kolkata,Home & Kitchen,UPI,5185.03,5,0.0,3.9
+IND-10099,2026-06-28,Kolkata,Electronics,UPI,30271.17,1,0.15,3.4
+IND-10100,2026-01-06,Delhi,Electronics,UPI,15223.79,5,0.0,4.3
+IND-10101,2026-06-20,Jaipur,Home & Kitchen,Cash on Delivery,2355.11,4,0.15,3.1
+IND-10102,2026-02-10,Delhi,Home & Kitchen,UPI,3012.19,1,0.0,4.9
+IND-10103,2026-01-07,Jaipur,Apparel,Cash on Delivery,1121.77,4,0.1,4.8
+IND-10104,2026-05-11,Mumbai,Apparel,Debit Card,3997.26,1,0.15,3.2
+IND-10105,2026-04-06,Ahmedabad,Electronics,Credit Card,14537.99,1,0.0,3.5
+IND-10106,2026-05-31,Ahmedabad,Home & Kitchen,Credit Card,4948.06,1,0.0,4.1
+IND-10107,2026-01-20,Ahmedabad,Electronics,UPI,36158.91,3,0.2,4.4
+IND-10108,2026-01-15,Kolkata,Home & Kitchen,Credit Card,6748.98,4,0.0,3.8
+IND-10109,2026-04-13,Chennai,Groceries,UPI,1048.69,3,0.05,3.1
+IND-10110,2026-06-08,Ahmedabad,Groceries,Cash on Delivery,1126.33,1,0.05,3.0
+IND-10111,2026-03-15,Bengaluru,Books,UPI,1493.11,1,0.0,5.0
+IND-10112,2026-05-24,Ahmedabad,Home & Kitchen,UPI,5864.24,5,0.1,3.8
+IND-10113,2026-06-13,Pune,Books,Debit Card,1259.03,5,0.1,4.7
+IND-10114,2026-06-06,Chennai,Books,Credit Card,1373.32,4,0.05,3.9
+IND-10115,2026-04-02,Pune,Beauty,UPI,2415.87,1,0.15,4.8
+IND-10116,2026-05-06,Pune,Books,Credit Card,440.73,5,0.0,3.0
+IND-10117,2026-04-05,Mumbai,Home & Kitchen,UPI,4953.58,4,0.0,3.1
+IND-10118,2026-05-02,Delhi,Groceries,Credit Card,358.88,3,0.05,
+IND-10119,2026-04-13,Bengaluru,Apparel,UPI,3111.69,1,0.2,4.9
+IND-10120,2026-04-05,Delhi,Home & Kitchen,UPI,8138.33,5,0.0,3.5
+IND-10121,2026-03-20,Chennai,Electronics,UPI,24291.11,3,0.0,3.6
+IND-10122,2026-04-28,Kolkata,Beauty,UPI,1440.67,1,0.05,3.8
+IND-10123,2026-05-16,Kolkata,Beauty,UPI,348.57,2,0.15,3.7
+IND-10124,2026-06-15,Chennai,Electronics,UPI,43290.42,3,0.0,3.2
+IND-10125,2026-04-21,Jaipur,Books,UPI,333.9,1,0.05,4.8
+IND-10126,2026-01-19,Pune,Electronics,UPI,4245.86,2,0.1,3.4
+IND-10127,2026-04-16,Mumbai,Books,Credit Card,519.89,3,0.05,4.4
+IND-10128,2026-02-26,Ahmedabad,Electronics,UPI,5285.04,5,0.0,2.9
+IND-10129,2026-01-05,Pune,Groceries,Debit Card,1082.99,1,0.0,2.9
+IND-10130,2026-01-14,Kolkata,Home & Kitchen,Cash on Delivery,4580.31,3,0.05,4.2
+IND-10131,2026-04-17,Pune,Books,UPI,606.34,5,0.05,3.5
+IND-10132,2026-06-20,Pune,Groceries,Cash on Delivery,254.47,5,0.15,4.2
+IND-10133,2026-04-02,Mumbai,Beauty,UPI,,5,0.1,3.0
+IND-10134,2026-03-22,Pune,Books,UPI,699.86,1,0.1,
+IND-10135,2026-01-16,Ahmedabad,Apparel,Debit Card,742.11,5,0.2,4.4
+IND-10136,2026-05-02,Hyderabad,Books,Debit Card,1107.65,5,0.05,4.7
+IND-10137,2026-01-10,Kolkata,Books,Net Banking,469.13,2,0.05,3.1
+IND-10138,2026-06-01,Mumbai,Groceries,UPI,769.25,3,0.2,3.5
+IND-10139,2026-05-27,Hyderabad,Books,Debit Card,712.36,3,0.0,3.6
+IND-10140,2026-06-28,Chennai,Beauty,UPI,1395.68,3,0.1,4.0
+IND-10141,2026-02-21,Kochi,Books,UPI,202.16,2,0.1,3.5
+IND-10142,2026-01-30,Bengaluru,Books,UPI,345.69,5,0.0,2.9
+IND-10143,2026-02-23,Bengaluru,Home & Kitchen,Cash on Delivery,7388.39,5,0.05,3.6
+IND-10144,2026-05-24,Chennai,Apparel,UPI,504.93,2,0.0,3.4
+IND-10145,2026-02-09,Kochi,Books,Net Banking,860.62,5,0.0,3.6
+IND-10146,2026-06-09,Jaipur,Groceries,Credit Card,1153.48,2,0.05,
+IND-10147,2026-01-28,Mumbai,Home & Kitchen,Debit Card,3098.06,4,0.0,3.4
+IND-10148,2026-01-09,Bengaluru,Apparel,Debit Card,2225.31,3,0.1,4.2
+IND-10149,2026-02-09,Jaipur,Apparel,Net Banking,3622.32,3,0.15,3.7
+IND-10150,2026-05-16,Mumbai,Electronics,UPI,38251.16,1,0.15,
+IND-10151,2026-04-19,Jaipur,Beauty,UPI,965.96,4,0.0,4.0
+IND-10152,2026-03-05,Bengaluru,Electronics,Credit Card,16205.84,2,0.0,4.5
+IND-10153,2026-04-29,Kochi,Electronics,UPI,12805.52,2,0.0,3.6
+IND-10154,2026-04-27,Bengaluru,Beauty,UPI,1569.62,1,0.0,4.1
+IND-10155,2026-04-10,Chennai,Home & Kitchen,UPI,5934.39,5,0.2,4.9
+IND-10156,2026-04-03,Kolkata,Groceries,UPI,617.92,1,0.05,3.9
+IND-10157,2026-01-19,Delhi,Books,UPI,629.96,4,0.0,4.8
+IND-10158,2026-02-16,Pune,Groceries,UPI,,5,0.15,4.5
+IND-10159,2026-04-05,Pune,Electronics,Cash on Delivery,4564.19,1,0.05,2.9
+IND-10160,2026-01-25,Ahmedabad,Books,UPI,799.0,3,0.0,3.7
+IND-10161,2026-03-27,Kochi,Apparel,Cash on Delivery,3346.23,3,0.0,4.3
+IND-10162,2026-01-22,Kolkata,Home & Kitchen,Cash on Delivery,1618.68,2,0.1,5.0
+IND-10163,2026-05-22,Chennai,Beauty,UPI,380.28,4,0.1,3.8
+IND-10164,2026-01-19,Chennai,Beauty,Debit Card,630.06,3,0.0,3.0
+IND-10165,2026-01-17,Chennai,Groceries,Credit Card,2033.59,3,0.15,4.0
+IND-10166,2026-04-25,Jaipur,Books,Debit Card,212.04,3,0.15,3.1
+IND-10167,2026-02-09,Hyderabad,Home & Kitchen,UPI,1925.41,5,0.15,4.5
+IND-10168,2026-03-05,Delhi,Groceries,UPI,214.13,4,0.0,3.9
+IND-10169,2026-02-26,Hyderabad,Electronics,UPI,7201.75,2,0.0,4.4
+IND-10170,2026-02-08,Mumbai,Groceries,Credit Card,1421.31,5,0.15,4.7
+IND-10171,2026-05-18,Delhi,Home & Kitchen,Cash on Delivery,,5,0.0,4.2
+IND-10172,2026-05-05,Mumbai,Beauty,Credit Card,1815.33,5,0.1,4.1
+IND-10173,2026-02-12,Ahmedabad,Electronics,Debit Card,27583.3,4,0.1,4.5
+IND-10174,2026-05-04,Ahmedabad,Books,Cash on Delivery,1304.27,2,0.0,4.7
+IND-10175,2026-05-09,Kolkata,Beauty,Credit Card,263.04,4,0.1,4.7
+IND-10176,2026-04-08,Chennai,Beauty,UPI,2596.77,2,0.2,2.9
+IND-10177,2026-04-15,Ahmedabad,Groceries,Net Banking,1419.19,2,0.1,4.0
+IND-10178,2026-06-18,Delhi,Electronics,UPI,9416.6,3,0.05,3.3
+IND-10179,2026-03-23,Kochi,Apparel,UPI,3591.75,5,0.15,4.7
+IND-10180,2026-03-11,Pune,Beauty,Credit Card,2602.6,3,0.05,4.2
+IND-10181,2026-04-08,Kochi,Beauty,Cash on Delivery,949.22,2,0.1,3.7
+IND-10182,2026-05-31,Delhi,Home & Kitchen,UPI,7842.23,3,0.15,3.2
+IND-10183,2026-05-08,Chennai,Electronics,Credit Card,21814.44,2,0.1,3.5
+IND-10184,2026-01-14,Kolkata,Electronics,UPI,28145.54,4,0.0,4.3
+IND-10185,2026-03-24,Chennai,Groceries,UPI,2168.53,2,0.0,3.2
+IND-10186,2026-05-14,Chennai,Home & Kitchen,UPI,3328.44,3,0.0,3.0
+IND-10187,2026-02-10,Delhi,Electronics,Debit Card,37059.27,2,0.05,4.8
+IND-10188,2026-06-27,Hyderabad,Books,Net Banking,613.92,2,0.05,4.5
+IND-10189,2026-05-26,Bengaluru,Home & Kitchen,UPI,6873.63,5,0.05,3.2
+IND-10190,2026-06-02,Hyderabad,Electronics,UPI,28031.19,2,0.05,3.4
+IND-10191,2026-01-15,Kolkata,Electronics,UPI,11695.12,1,0.1,4.9
+IND-10192,2026-04-15,Kolkata,Groceries,UPI,998.75,2,0.15,4.4
+IND-10193,2026-04-06,Kolkata,Books,Credit Card,612.93,3,0.0,4.1
+IND-10194,2026-04-23,Hyderabad,Books,Debit Card,301.54,1,0.1,3.5
+IND-10195,2026-06-03,Kochi,Groceries,Credit Card,211.16,2,0.1,3.5
+IND-10196,2026-03-05,Mumbai,Apparel,UPI,1885.91,1,0.05,
+IND-10197,2026-04-07,Hyderabad,Beauty,Credit Card,302.34,3,0.0,4.4
+IND-10198,2026-05-03,Delhi,Groceries,UPI,489.25,4,0.1,2.9
+IND-10199,2026-05-16,Hyderabad,Apparel,UPI,3400.73,5,0.2,2.8
+IND-10200,2026-05-19,Kochi,Groceries,Cash on Delivery,1601.59,2,0.1,4.4
+IND-10201,2026-03-02,Hyderabad,Electronics,Debit Card,33889.67,5,0.15,4.9
+IND-10202,2026-06-29,Kochi,Apparel,Cash on Delivery,1768.61,2,0.2,4.5
+IND-10203,2026-01-02,Chennai,Home & Kitchen,Cash on Delivery,7609.16,4,0.05,3.8
+IND-10204,2026-03-30,Kolkata,Beauty,Credit Card,1883.03,3,0.1,3.9
+IND-10205,2026-04-20,Chennai,Books,Cash on Delivery,363.83,4,0.05,3.8
+IND-10206,2026-01-12,Bengaluru,Books,UPI,386.83,4,0.2,3.5
+IND-10207,2026-03-23,Ahmedabad,Home & Kitchen,UPI,6014.07,3,0.0,3.9
+IND-10208,2026-04-18,Kochi,Electronics,UPI,9850.12,2,0.05,3.7
+IND-10209,2026-04-20,Bengaluru,Groceries,UPI,1189.95,3,0.15,4.1
+IND-10210,2026-01-22,Ahmedabad,Beauty,UPI,2977.38,5,0.0,4.8
+IND-10211,2026-02-19,Bengaluru,Electronics,UPI,2670.32,5,0.1,5.0
+IND-10212,2026-02-14,Ahmedabad,Beauty,Debit Card,295.59,5,0.05,
+IND-10213,2026-04-26,Ahmedabad,Books,Debit Card,1491.01,1,0.2,3.6
+IND-10214,2026-03-01,Chennai,Apparel,Credit Card,2838.56,3,0.15,3.2
+IND-10215,2026-04-13,Ahmedabad,Books,UPI,364.98,1,0.0,3.6
+IND-10216,2026-05-12,Bengaluru,Beauty,Debit Card,2717.58,4,0.1,3.4
+IND-10217,2026-05-24,Mumbai,Electronics,UPI,39916.16,5,0.0,3.2
+IND-10218,2026-02-03,Mumbai,Electronics,UPI,25288.52,1,0.1,4.5
+IND-10219,2026-06-12,Chennai,Home & Kitchen,UPI,5436.52,4,0.1,3.9
+IND-10220,2026-01-30,Kochi,Beauty,UPI,1001.26,5,0.15,4.8
+IND-10221,2026-01-04,Delhi,Electronics,UPI,4647.09,5,0.0,2.9
+IND-10222,2026-01-09,Chennai,Home & Kitchen,Debit Card,5216.0,2,0.0,2.9
+IND-10223,2026-02-06,Ahmedabad,Electronics,Debit Card,15027.1,1,0.1,3.7
+IND-10224,2026-06-07,Bengaluru,Home & Kitchen,Debit Card,5775.33,5,0.05,3.0
+IND-10225,2026-02-07,Ahmedabad,Home & Kitchen,UPI,7173.59,5,0.05,3.4
+IND-10226,2026-05-05,Hyderabad,Electronics,Debit Card,3271.82,3,0.0,5.0
+IND-10227,2026-03-17,Jaipur,Books,Credit Card,974.43,5,0.0,3.3
+IND-10228,2026-01-08,Pune,Beauty,UPI,886.02,1,0.15,3.2
+IND-10229,2026-03-21,Pune,Beauty,Credit Card,2653.19,4,0.0,4.1
+IND-10230,2026-01-06,Delhi,Electronics,Credit Card,13280.74,1,0.05,3.9
+IND-10231,2026-03-27,Chennai,Apparel,UPI,2943.08,5,0.2,4.1
+IND-10232,2026-04-11,Jaipur,Apparel,UPI,2714.16,4,0.0,3.6
+IND-10233,2026-04-04,Mumbai,Groceries,Credit Card,962.14,5,0.1,4.6
+IND-10234,2026-02-20,Ahmedabad,Electronics,UPI,31298.88,3,0.0,3.1
+IND-10235,2026-05-18,Chennai,Beauty,UPI,2245.87,1,0.15,3.7
+IND-10236,2026-04-18,Ahmedabad,Books,UPI,937.02,1,0.1,4.3
+IND-10237,2026-02-15,Kolkata,Books,Cash on Delivery,1185.95,2,0.15,4.7
+IND-10238,2026-03-20,Chennai,Apparel,UPI,4433.67,4,0.0,3.6
+IND-10239,2026-01-20,Hyderabad,Electronics,UPI,20319.08,1,0.05,
+IND-10240,2026-06-16,Kolkata,Beauty,UPI,1665.1,5,0.1,3.0
+IND-10241,2026-05-16,Delhi,Apparel,Net Banking,549.88,2,0.0,3.2
+IND-10242,2026-02-21,Pune,Home & Kitchen,Credit Card,6847.83,3,0.0,3.0
+IND-10243,2026-05-02,Mumbai,Beauty,Cash on Delivery,1680.63,2,0.0,4.4
+IND-10244,2026-05-03,Kolkata,Electronics,UPI,19838.36,3,0.2,3.4
+IND-10245,2026-04-20,Kolkata,Electronics,UPI,6498.06,3,0.1,4.4
+IND-10246,2026-01-10,Mumbai,Electronics,Credit Card,40310.4,1,0.1,2.9
+IND-10247,2026-06-08,Ahmedabad,Electronics,UPI,19287.81,3,0.1,4.7
+IND-10248,2026-06-22,Chennai,Electronics,Debit Card,31509.72,4,0.05,4.6
+IND-10249,2026-06-25,Ahmedabad,Books,Net Banking,394.19,5,0.05,3.0
+IND-10250,2026-06-26,Mumbai,Home & Kitchen,UPI,8188.55,2,0.05,2.9
+IND-10251,2026-06-17,Delhi,Beauty,Cash on Delivery,740.71,5,0.1,2.9
+IND-10252,2026-05-14,Chennai,Books,Credit Card,459.4,5,0.0,4.7
+IND-10253,2026-01-11,Delhi,Beauty,UPI,2612.2,5,0.15,3.3
+IND-10254,2026-03-25,Hyderabad,Apparel,Credit Card,4150.33,2,0.15,4.0
+IND-10255,2026-02-14,Kolkata,Apparel,UPI,1348.59,5,0.0,3.7
+IND-10256,2026-02-09,Delhi,Beauty,Debit Card,1541.95,3,0.05,4.6
+IND-10257,2026-05-30,Kolkata,Apparel,UPI,3433.98,1,0.0,3.9
+IND-10258,2026-05-27,Delhi,Electronics,UPI,39830.54,2,0.2,3.9
+IND-10259,2026-04-04,Delhi,Books,Credit Card,692.77,4,0.15,5.0
+IND-10260,2026-05-13,Pune,Books,UPI,872.13,1,0.2,3.1
+IND-10261,2026-01-24,Ahmedabad,Beauty,UPI,2289.72,3,0.0,4.6
+IND-10262,2026-02-09,Delhi,Beauty,Debit Card,2260.62,4,0.0,2.9
+IND-10263,2026-06-04,Bengaluru,Electronics,UPI,35775.81,1,0.0,3.9
+IND-10264,2026-03-23,Kochi,Books,UPI,940.91,3,0.0,4.7
+IND-10265,2026-04-09,Kochi,Beauty,UPI,537.69,2,0.0,4.3
+IND-10266,2026-03-25,Pune,Books,UPI,1375.17,3,0.0,4.3
+IND-10267,2026-02-06,Chennai,Books,UPI,1325.24,2,0.2,3.4
+IND-10268,2026-05-29,Hyderabad,Beauty,Debit Card,2444.77,5,0.0,3.7
+IND-10269,2026-05-17,Kolkata,Groceries,Cash on Delivery,354.72,1,0.0,3.6
+IND-10270,2026-05-04,Pune,Electronics,UPI,11186.89,5,0.15,3.9
+IND-10271,2026-03-05,Bengaluru,Groceries,Cash on Delivery,1674.38,4,0.05,3.8
+IND-10272,2026-04-26,Mumbai,Apparel,Credit Card,592.56,5,0.1,3.5
+IND-10273,2026-06-21,Delhi,Electronics,Credit Card,44117.05,5,0.1,3.5
+IND-10274,2026-04-27,Kochi,Electronics,Debit Card,18528.65,1,0.15,3.4
+IND-10275,2026-03-30,Chennai,Books,Debit Card,1135.11,5,0.1,3.6
+IND-10276,2026-02-18,Chennai,Home & Kitchen,Debit Card,7589.33,3,0.05,3.1
+IND-10277,2026-04-05,Chennai,Home & Kitchen,Credit Card,3596.5,5,0.1,4.7
+IND-10278,2026-03-08,Ahmedabad,Books,Credit Card,614.87,5,0.05,4.1
+IND-10279,2026-04-21,Mumbai,Home & Kitchen,UPI,5330.8,3,0.0,3.1
+IND-10280,2026-01-09,Mumbai,Home & Kitchen,UPI,5106.01,2,0.05,4.3
+IND-10281,2026-02-04,Bengaluru,Electronics,Credit Card,19888.45,1,0.0,4.7
+IND-10282,2026-05-22,Chennai,Beauty,UPI,1904.88,1,0.1,3.3
+IND-10283,2026-03-10,Kolkata,Groceries,UPI,2067.53,2,0.0,3.1
+IND-10284,2026-03-19,Chennai,Electronics,UPI,22374.71,5,0.0,2.8
+IND-10285,2026-04-08,Chennai,Books,UPI,455.76,3,0.0,2.9
+IND-10286,2026-03-20,Kochi,Books,Credit Card,690.37,3,0.15,4.5
+IND-10287,2026-05-17,Delhi,Electronics,Credit Card,19249.55,2,0.0,5.0
+IND-10288,2026-02-14,Pune,Apparel,UPI,1024.43,3,0.1,2.9
+IND-10289,2026-05-17,Pune,Electronics,UPI,9422.04,4,0.15,4.4
+IND-10290,2026-02-07,Chennai,Apparel,UPI,3238.25,5,0.0,3.0
+IND-10291,2026-03-08,Jaipur,Electronics,UPI,16927.8,4,0.1,4.1
+IND-10292,2026-04-16,Bengaluru,Books,Debit Card,1441.37,4,0.0,4.5
+IND-10293,2026-06-09,Kochi,Home & Kitchen,Credit Card,2373.13,5,0.0,3.6
+IND-10294,2026-02-11,Hyderabad,Beauty,Credit Card,522.04,3,0.1,2.8
+IND-10295,2026-04-16,Pune,Books,Credit Card,1179.56,5,0.15,4.1
+IND-10296,2026-01-12,Pune,Home & Kitchen,Cash on Delivery,7536.39,2,0.0,5.0
+IND-10297,2026-01-14,Jaipur,Home & Kitchen,Debit Card,2652.72,1,0.05,3.4
+IND-10298,2026-05-19,Chennai,Electronics,Credit Card,11088.74,3,0.0,3.2
+IND-10299,2026-05-10,Bengaluru,Electronics,UPI,10395.06,1,0.05,3.1
+IND-10300,2026-03-09,Mumbai,Home & Kitchen,UPI,,1,0.1,4.0
+IND-10301,2026-04-23,Hyderabad,Electronics,Cash on Delivery,22407.71,5,0.1,4.1
+IND-10302,2026-03-10,Jaipur,Electronics,UPI,13526.19,4,0.1,4.5
+IND-10303,2026-02-19,Mumbai,Apparel,UPI,680.69,2,0.0,4.5
+IND-10304,2026-03-19,Jaipur,Beauty,Cash on Delivery,1574.1,5,0.1,4.8
+IND-10305,2026-02-26,Pune,Groceries,Debit Card,2116.63,1,0.1,4.6
+IND-10306,2026-05-27,Delhi,Books,UPI,1048.27,2,0.1,3.3
+IND-10307,2026-03-16,Hyderabad,Groceries,UPI,1165.79,4,0.0,4.0
+IND-10308,2026-02-27,Pune,Apparel,UPI,942.77,2,0.05,3.5
+IND-10309,2026-04-07,Hyderabad,Groceries,Credit Card,667.49,4,0.05,3.5
+IND-10310,2026-05-17,Delhi,Electronics,UPI,15027.89,5,0.0,
+IND-10311,2026-02-19,Kolkata,Books,Cash on Delivery,1194.24,1,0.0,4.3
+IND-10312,2026-06-19,Kolkata,Apparel,Cash on Delivery,4006.84,1,0.05,4.9
+IND-10313,2026-03-25,Delhi,Groceries,Credit Card,1998.37,5,0.1,3.7
+IND-10314,2026-04-29,Bengaluru,Beauty,Credit Card,2957.56,3,0.0,4.0
+IND-10315,2026-06-22,Bengaluru,Home & Kitchen,UPI,8357.17,3,0.15,3.9
+IND-10316,2026-03-19,Kolkata,Groceries,UPI,2103.65,3,0.05,3.0
+IND-10317,2026-02-05,Ahmedabad,Home & Kitchen,Debit Card,981.76,3,0.1,3.3
+IND-10318,2026-05-15,Ahmedabad,Books,UPI,379.13,4,0.05,4.0
+IND-10319,2026-01-02,Kochi,Apparel,UPI,1717.87,3,0.05,2.9
+IND-10320,2026-03-24,Ahmedabad,Home & Kitchen,UPI,4878.48,1,0.1,4.8
+IND-10321,2026-06-26,Hyderabad,Beauty,UPI,516.69,4,0.2,3.1
+IND-10322,2026-03-16,Delhi,Home & Kitchen,UPI,7250.96,4,0.05,3.2
+IND-10323,2026-05-04,Kolkata,Groceries,Debit Card,1414.35,1,0.05,4.5
+IND-10324,2026-04-05,Kochi,Electronics,Debit Card,25550.49,2,0.1,3.0
+IND-10325,2026-02-08,Kochi,Apparel,Credit Card,1161.25,4,0.1,4.8
+IND-10326,2026-02-27,Bengaluru,Beauty,Net Banking,946.45,4,0.0,4.4
+IND-10327,2026-04-05,Bengaluru,Home & Kitchen,UPI,1698.53,1,0.05,3.0
+IND-10328,2026-01-19,Mumbai,Apparel,Net Banking,3907.73,1,0.05,4.3
+IND-10329,2026-03-16,Delhi,Groceries,Credit Card,1347.67,3,0.2,4.2
+IND-10330,2026-03-16,Pune,Home & Kitchen,UPI,6354.55,3,0.05,4.5
+IND-10331,2026-05-31,Pune,Home & Kitchen,Cash on Delivery,2797.87,5,0.05,4.6
+IND-10332,2026-01-23,Hyderabad,Books,UPI,682.63,3,0.2,4.4
+IND-10333,2026-06-01,Hyderabad,Apparel,UPI,2119.42,5,0.05,4.1
+IND-10334,2026-03-15,Jaipur,Home & Kitchen,UPI,6556.12,2,0.0,3.5
+IND-10335,2026-04-28,Chennai,Groceries,UPI,1733.32,3,0.0,4.3
+IND-10336,2026-04-11,Jaipur,Beauty,UPI,818.74,1,0.0,4.9
+IND-10337,2026-02-23,Kochi,Electronics,Credit Card,42515.4,3,0.0,4.1
+IND-10338,2026-06-17,Hyderabad,Electronics,Net Banking,7627.85,1,0.05,4.3
+IND-10339,2026-02-10,Bengaluru,Groceries,UPI,1987.05,3,0.1,3.8
+IND-10340,2026-01-07,Kochi,Home & Kitchen,Credit Card,1213.2,2,0.1,4.5
+IND-10341,2026-05-16,Kolkata,Books,UPI,543.9,1,0.0,5.0
+IND-10342,2026-04-22,Bengaluru,Groceries,Net Banking,1885.28,1,0.05,3.2
+IND-10343,2026-06-10,Kolkata,Beauty,UPI,743.6,3,0.0,3.2
+IND-10344,2026-03-24,Pune,Groceries,UPI,997.81,5,0.2,4.0
+IND-10345,2026-01-04,Kochi,Electronics,Credit Card,21619.02,1,0.0,3.9
+IND-10346,2026-01-04,Bengaluru,Electronics,Credit Card,12923.51,3,0.1,4.1
+IND-10347,2026-03-19,Kochi,Beauty,Debit Card,2203.17,2,0.0,2.9
+IND-10348,2026-02-14,Kochi,Electronics,Credit Card,38681.72,5,0.1,3.7
+IND-10349,2026-06-15,Delhi,Beauty,Debit Card,2655.08,3,0.05,4.1
+IND-10350,2026-01-22,Delhi,Apparel,UPI,1857.29,5,0.1,4.1
+IND-10351,2026-06-08,Pune,Electronics,UPI,25061.14,2,0.0,4.2
+IND-10352,2026-02-09,Mumbai,Apparel,UPI,1493.63,1,0.15,4.4
+IND-10353,2026-01-22,Bengaluru,Home & Kitchen,UPI,2382.85,3,0.05,4.2
+IND-10354,2026-02-19,Chennai,Groceries,UPI,480.57,4,0.1,4.5
+IND-10355,2026-01-26,Kochi,Books,Credit Card,1422.02,5,0.15,4.2
+IND-10356,2026-03-14,Kochi,Home & Kitchen,UPI,7592.71,5,0.2,4.0
+IND-10357,2026-03-01,Delhi,Groceries,Credit Card,1743.59,5,0.0,4.1
+IND-10358,2026-04-06,Jaipur,Home & Kitchen,Credit Card,4593.06,4,0.0,3.0
+IND-10359,2026-04-07,Mumbai,Beauty,Credit Card,1599.17,2,0.0,3.4
+IND-10360,2026-01-01,Ahmedabad,Groceries,Credit Card,1235.98,3,0.0,4.0
+IND-10361,2026-01-23,Jaipur,Electronics,UPI,25304.14,1,0.05,4.7
+IND-10362,2026-01-30,Jaipur,Groceries,UPI,1040.85,3,0.2,
+IND-10363,2026-02-05,Bengaluru,Beauty,Credit Card,612.33,2,0.2,3.0
+IND-10364,2026-01-17,Jaipur,Apparel,Credit Card,1002.66,1,0.05,4.1
+IND-10365,2026-02-26,Delhi,Beauty,UPI,2868.69,2,0.1,3.3
+IND-10366,2026-04-09,Pune,Home & Kitchen,UPI,4304.45,3,0.15,4.4
+IND-10367,2026-02-25,Chennai,Home & Kitchen,Debit Card,8120.96,2,0.2,4.6
+IND-10368,2026-03-01,Hyderabad,Apparel,Credit Card,1154.31,5,0.0,4.1
+IND-10369,2026-03-26,Mumbai,Beauty,UPI,1774.65,3,0.05,
+IND-10370,2026-04-09,Ahmedabad,Electronics,UPI,11327.98,5,0.15,3.5
+IND-10371,2026-03-01,Hyderabad,Apparel,Net Banking,1512.74,4,0.0,3.8
+IND-10372,2026-02-09,Kolkata,Groceries,UPI,211.61,1,0.05,4.7
+IND-10373,2026-03-15,Chennai,Groceries,Net Banking,393.85,2,0.2,4.4
+IND-10374,2026-01-05,Hyderabad,Groceries,UPI,2029.54,4,0.2,3.9
+IND-10375,2026-03-30,Jaipur,Electronics,Credit Card,16165.15,3,0.15,3.6
+IND-10376,2026-06-19,Mumbai,Apparel,UPI,2932.52,2,0.1,2.9
+IND-10377,2026-03-13,Ahmedabad,Electronics,UPI,22263.1,3,0.0,3.1
+IND-10378,2026-01-20,Ahmedabad,Home & Kitchen,Cash on Delivery,3643.66,5,0.0,3.2
+IND-10379,2026-05-08,Hyderabad,Groceries,UPI,1240.37,2,0.05,3.6
+IND-10380,2026-01-23,Bengaluru,Home & Kitchen,Cash on Delivery,1916.64,1,0.05,4.9
+IND-10381,2026-02-04,Mumbai,Home & Kitchen,UPI,8407.69,2,0.05,3.9
+IND-10382,2026-01-27,Kochi,Books,Net Banking,1263.8,5,0.1,3.3
+IND-10383,2026-06-09,Kochi,Home & Kitchen,Cash on Delivery,6407.08,4,0.05,3.0
+IND-10384,2026-06-26,Bengaluru,Home & Kitchen,Credit Card,4196.95,5,0.1,3.5
+IND-10385,2026-04-13,Mumbai,Home & Kitchen,UPI,1638.3,5,0.0,4.6
+IND-10386,2026-04-22,Delhi,Home & Kitchen,Debit Card,7857.39,1,0.0,3.6
+IND-10387,2026-04-27,Mumbai,Home & Kitchen,Credit Card,3165.24,2,0.0,4.5
+IND-10388,2026-04-20,Jaipur,Apparel,Cash on Delivery,700.43,1,0.0,4.6
+IND-10389,2026-04-08,Jaipur,Apparel,UPI,1869.61,1,0.15,3.0
+IND-10390,2026-06-27,Delhi,Books,UPI,1232.79,5,0.05,4.1
+IND-10391,2026-05-12,Ahmedabad,Groceries,UPI,1426.55,5,0.0,
+IND-10392,2026-01-16,Delhi,Home & Kitchen,Debit Card,6481.79,1,0.1,3.7
+IND-10393,2026-03-12,Hyderabad,Apparel,Cash on Delivery,3674.54,4,0.05,2.9
+IND-10394,2026-06-25,Pune,Groceries,UPI,584.51,3,0.0,4.8
+IND-10395,2026-03-14,Ahmedabad,Home & Kitchen,Debit Card,7882.64,1,0.0,4.7
+IND-10396,2026-02-06,Jaipur,Home & Kitchen,Cash on Delivery,3947.72,5,0.0,3.9
+IND-10397,2026-06-06,Mumbai,Home & Kitchen,UPI,5576.01,5,0.1,4.0
+IND-10398,2026-04-23,Delhi,Groceries,UPI,154.73,3,0.0,3.3
+IND-10399,2026-04-12,Bengaluru,Beauty,Debit Card,2981.76,4,0.0,4.6
+IND-10400,2026-03-17,Hyderabad,Home & Kitchen,Credit Card,2675.26,2,0.0,3.9
+IND-10401,2026-01-23,Kochi,Books,UPI,280.68,4,0.05,2.9
+IND-10402,2026-03-11,Ahmedabad,Books,Net Banking,795.74,3,0.0,4.3
+IND-10403,2026-03-20,Hyderabad,Home & Kitchen,Credit Card,1445.14,5,0.15,4.9
+IND-10404,2026-06-17,Kochi,Beauty,Cash on Delivery,,1,0.0,4.6
+IND-10405,2026-02-25,Chennai,Electronics,Net Banking,29372.02,1,0.1,3.4
+IND-10406,2026-01-27,Pune,Beauty,Debit Card,1330.55,5,0.05,2.9
+IND-10407,2026-03-18,Chennai,Beauty,Credit Card,2785.09,2,0.05,4.9
+IND-10408,2026-06-29,Delhi,Home & Kitchen,UPI,2985.17,2,0.0,4.9
+IND-10409,2026-03-28,Kochi,Books,Credit Card,1144.03,4,0.15,4.0
+IND-10410,2026-03-10,Mumbai,Home & Kitchen,UPI,4134.91,1,0.15,4.2
+IND-10411,2026-05-01,Delhi,Apparel,Credit Card,3139.81,3,0.0,3.8
+IND-10412,2026-04-27,Bengaluru,Books,UPI,979.6,2,0.0,3.7
+IND-10413,2026-02-23,Bengaluru,Apparel,Credit Card,2391.14,1,0.15,3.1
+IND-10414,2026-06-24,Delhi,Apparel,UPI,4300.24,5,0.05,3.0
+IND-10415,2026-04-17,Mumbai,Home & Kitchen,UPI,3175.98,1,0.0,3.3
+IND-10416,2026-01-11,Kolkata,Beauty,UPI,737.4,1,0.0,4.6
+IND-10417,2026-03-15,Kochi,Groceries,Credit Card,1540.09,4,0.1,3.1
+IND-10418,2026-06-16,Delhi,Groceries,Debit Card,1884.32,5,0.1,3.3
+IND-10419,2026-03-12,Bengaluru,Electronics,UPI,4210.78,1,0.05,4.0
+IND-10420,2026-04-13,Pune,Electronics,Net Banking,21609.39,4,0.2,3.3
+IND-10421,2026-04-21,Kochi,Electronics,Net Banking,40430.73,3,0.05,3.2
+IND-10422,2026-05-07,Kolkata,Electronics,UPI,34358.79,5,0.0,4.0
+IND-10423,2026-06-07,Ahmedabad,Beauty,Credit Card,2977.47,1,0.05,3.6
+IND-10424,2026-01-27,Pune,Beauty,UPI,1711.39,5,0.05,4.2
+IND-10425,2026-04-04,Chennai,Books,UPI,1057.99,4,0.0,4.8
+IND-10426,2026-04-07,Delhi,Electronics,Credit Card,15355.41,5,0.0,3.1
+IND-10427,2026-01-28,Jaipur,Electronics,UPI,42770.26,2,0.05,4.8
+IND-10428,2026-05-02,Jaipur,Apparel,Net Banking,1965.34,5,0.1,4.8
+IND-10429,2026-01-22,Mumbai,Home & Kitchen,Cash on Delivery,6381.94,4,0.0,4.6
+IND-10430,2026-03-24,Ahmedabad,Groceries,Net Banking,976.44,1,0.05,4.2
+IND-10431,2026-03-01,Mumbai,Groceries,Credit Card,1301.73,5,0.1,4.2
+IND-10432,2026-01-28,Ahmedabad,Apparel,Credit Card,3379.13,4,0.1,4.2
+IND-10433,2026-05-29,Jaipur,Books,Cash on Delivery,861.61,2,0.1,4.3
+IND-10434,2026-02-13,Delhi,Apparel,UPI,4128.35,3,0.15,2.8
+IND-10435,2026-02-15,Chennai,Electronics,UPI,20320.29,2,0.1,4.9
+IND-10436,2026-06-03,Delhi,Books,Credit Card,1041.19,3,0.0,4.1
+IND-10437,2026-06-07,Pune,Beauty,UPI,1191.5,5,0.05,4.5
+IND-10438,2026-01-07,Kochi,Electronics,UPI,19846.66,5,0.1,3.6
+IND-10439,2026-02-20,Mumbai,Groceries,UPI,1052.1,2,0.0,2.8
+IND-10440,2026-05-08,Hyderabad,Books,Credit Card,363.55,5,0.0,3.9
+IND-10441,2026-05-21,Kochi,Books,UPI,319.24,3,0.0,3.9
+IND-10442,2026-06-29,Hyderabad,Beauty,UPI,2085.6,4,0.05,3.8
+IND-10443,2026-04-10,Delhi,Groceries,UPI,1493.81,4,0.05,3.5
+IND-10444,2026-01-02,Chennai,Groceries,UPI,1508.96,3,0.0,3.3
+IND-10445,2026-06-07,Pune,Books,Net Banking,225.7,3,0.15,4.0
+IND-10446,2026-01-29,Kolkata,Electronics,UPI,16378.24,3,0.2,3.6
+IND-10447,2026-01-22,Hyderabad,Apparel,Credit Card,1291.24,5,0.0,4.9
+IND-10448,2026-05-02,Kochi,Home & Kitchen,Debit Card,6703.03,2,0.2,3.2
+IND-10449,2026-04-19,Pune,Books,UPI,1318.82,2,0.0,3.5
+IND-10450,2026-01-11,Bengaluru,Electronics,Net Banking,12983.92,2,0.2,3.4
+IND-10451,2026-01-31,Kochi,Home & Kitchen,Debit Card,5809.58,1,0.2,4.0
+IND-10452,2026-04-17,Kochi,Groceries,Credit Card,415.19,2,0.0,3.9
+IND-10453,2026-02-15,Chennai,Home & Kitchen,UPI,2628.74,1,0.1,4.2
+IND-10454,2026-05-04,Mumbai,Beauty,UPI,631.3,1,0.2,4.9
+IND-10455,2026-03-16,Pune,Electronics,Cash on Delivery,14549.63,4,0.15,3.4
+IND-10456,2026-04-16,Pune,Beauty,Debit Card,2105.53,1,0.2,4.3
+IND-10457,2026-03-27,Delhi,Groceries,Cash on Delivery,2016.17,3,0.05,2.9
+IND-10458,2026-03-07,Kolkata,Books,Cash on Delivery,463.28,4,0.0,3.4
+IND-10459,2026-03-03,Jaipur,Groceries,UPI,1261.26,4,0.15,3.8
+IND-10460,2026-05-06,Delhi,Apparel,Debit Card,3305.56,3,0.1,2.9
+IND-10461,2026-04-03,Ahmedabad,Books,UPI,1438.8,1,0.1,4.2
+IND-10462,2026-04-17,Delhi,Books,Debit Card,993.08,5,0.05,4.3
+IND-10463,2026-04-14,Ahmedabad,Electronics,UPI,13342.04,5,0.05,4.4
+IND-10464,2026-02-07,Chennai,Books,UPI,1013.12,4,0.0,3.9
+IND-10465,2026-06-14,Mumbai,Books,Debit Card,616.64,1,0.1,4.1
+IND-10466,2026-04-12,Kochi,Groceries,Debit Card,2151.06,1,0.0,3.7
+IND-10467,2026-05-10,Delhi,Beauty,Credit Card,1349.11,2,0.1,2.9
+IND-10468,2026-06-08,Pune,Home & Kitchen,UPI,5951.96,1,0.15,3.0
+IND-10469,2026-06-16,Delhi,Groceries,UPI,197.62,5,0.05,4.2
+IND-10470,2026-05-01,Kochi,Electronics,Cash on Delivery,19502.61,2,0.05,5.0
+IND-10471,2026-05-22,Ahmedabad,Books,UPI,1337.64,2,0.0,2.8
+IND-10472,2026-03-26,Jaipur,Apparel,UPI,2940.91,5,0.2,4.0
+IND-10473,2026-05-13,Chennai,Books,Credit Card,777.13,5,0.1,4.5
+IND-10474,2026-02-27,Chennai,Home & Kitchen,UPI,7981.09,2,0.05,4.6
+IND-10475,2026-05-09,Kolkata,Groceries,Credit Card,1900.67,2,0.0,4.0
+IND-10476,2026-01-16,Ahmedabad,Electronics,UPI,16194.17,3,0.0,4.2
+IND-10477,2026-06-14,Jaipur,Books,Net Banking,907.91,4,0.05,4.3
+IND-10478,2026-02-14,Mumbai,Electronics,Cash on Delivery,23317.53,5,0.2,4.7
+IND-10479,2026-04-29,Kolkata,Groceries,Cash on Delivery,1446.02,5,0.1,3.1
+IND-10480,2026-01-03,Delhi,Beauty,Credit Card,1168.81,5,0.0,4.8
+IND-10481,2026-01-29,Bengaluru,Beauty,UPI,921.56,1,0.15,2.9
+IND-10482,2026-06-27,Jaipur,Beauty,Debit Card,2759.85,2,0.05,4.6
+IND-10483,2026-05-31,Bengaluru,Beauty,Net Banking,2790.65,3,0.15,3.0
+IND-10484,2026-02-10,Ahmedabad,Home & Kitchen,Credit Card,7230.92,1,0.0,3.2
+IND-10485,2026-01-24,Chennai,Apparel,Debit Card,4412.82,2,0.1,2.8
+IND-10486,2026-05-27,Bengaluru,Beauty,Debit Card,2298.73,1,0.2,3.8
+IND-10487,2026-06-28,Hyderabad,Books,Credit Card,1194.07,5,0.0,3.5
+IND-10488,2026-01-31,Pune,Beauty,Debit Card,2347.12,1,0.1,3.2
+IND-10489,2026-04-30,Ahmedabad,Home & Kitchen,UPI,4292.92,1,0.2,3.8
+IND-10490,2026-02-21,Kolkata,Electronics,Credit Card,21899.22,1,0.0,3.7
+IND-10491,2026-05-14,Kochi,Home & Kitchen,Credit Card,2345.83,1,0.0,4.5
+IND-10492,2026-03-17,Jaipur,Groceries,UPI,1471.88,3,0.1,4.8
+IND-10493,2026-01-23,Ahmedabad,Beauty,Net Banking,1045.63,2,0.0,4.2
+IND-10494,2026-02-28,Kolkata,Groceries,Credit Card,678.51,5,0.0,3.1
+IND-10495,2026-04-07,Bengaluru,Apparel,UPI,2843.85,2,0.05,3.4
+IND-10496,2026-05-24,Chennai,Electronics,Debit Card,19924.25,3,0.1,4.8
+IND-10497,2026-01-04,Delhi,Beauty,Debit Card,851.86,4,0.0,3.0
+IND-10498,2026-06-22,Hyderabad,Books,Debit Card,1260.87,4,0.0,3.7
+IND-10499,2026-04-27,Kochi,Electronics,UPI,39074.22,4,0.15,4.9
+IND-10500,2026-06-07,Chennai,Groceries,Net Banking,493.78,2,0.05,4.9
+IND-10501,2026-06-17,Delhi,Groceries,UPI,165.39,3,0.15,3.7
+IND-10502,2026-01-28,Kolkata,Groceries,Credit Card,839.07,5,0.05,4.3
+IND-10503,2026-01-17,Kochi,Beauty,UPI,2443.15,5,0.2,3.8
+IND-10504,2026-05-20,Jaipur,Electronics,Credit Card,38164.89,4,0.1,4.5
+IND-10505,2026-02-03,Bengaluru,Apparel,Debit Card,1053.32,4,0.0,2.9
+IND-10506,2026-01-27,Chennai,Apparel,Credit Card,3597.34,5,0.15,3.1
+IND-10507,2026-03-26,Pune,Apparel,Credit Card,962.82,4,0.05,4.2
+IND-10508,2026-06-14,Bengaluru,Beauty,Debit Card,1322.67,5,0.0,3.3
+IND-10509,2026-05-24,Bengaluru,Beauty,Debit Card,2996.18,1,0.0,4.3
+IND-10510,2026-04-04,Bengaluru,Electronics,UPI,10685.11,2,0.1,3.6
+IND-10511,2026-02-05,Kochi,Home & Kitchen,Cash on Delivery,1647.11,1,0.0,4.8
+IND-10512,2026-03-02,Ahmedabad,Apparel,Debit Card,2191.2,1,0.0,4.6
+IND-10513,2026-05-04,Jaipur,Apparel,Cash on Delivery,2978.67,3,0.0,3.9
+IND-10514,2026-01-29,Jaipur,Apparel,Cash on Delivery,4231.6,2,0.05,4.5
+IND-10515,2026-04-05,Kochi,Apparel,Cash on Delivery,4423.28,3,0.05,3.4
+IND-10516,2026-01-03,Delhi,Groceries,Debit Card,292.76,3,0.05,3.9
+IND-10517,2026-02-28,Jaipur,Beauty,Credit Card,629.49,4,0.0,3.2
+IND-10518,2026-02-14,Mumbai,Home & Kitchen,UPI,6804.98,5,0.0,4.7
+IND-10519,2026-05-03,Chennai,Books,Credit Card,551.82,5,0.1,4.6
+IND-10520,2026-06-14,Pune,Groceries,Debit Card,1963.94,2,0.05,4.8
+IND-10521,2026-01-27,Hyderabad,Electronics,Credit Card,30696.76,2,0.1,4.7
+IND-10522,2026-05-24,Delhi,Electronics,Net Banking,7253.4,4,0.0,4.9
+IND-10523,2026-04-29,Delhi,Apparel,UPI,3830.12,1,0.0,3.3
+IND-10524,2026-06-24,Jaipur,Apparel,UPI,1205.43,3,0.0,4.9
+IND-10525,2026-06-14,Hyderabad,Beauty,Credit Card,1414.61,3,0.05,4.1
+IND-10526,2026-01-19,Hyderabad,Beauty,UPI,1768.51,1,0.05,3.7
+IND-10527,2026-05-14,Kochi,Beauty,UPI,1627.11,4,0.15,4.0
+IND-10528,2026-04-17,Delhi,Home & Kitchen,UPI,5957.92,2,0.05,3.6
+IND-10529,2026-01-21,Kochi,Home & Kitchen,Net Banking,5686.76,1,0.05,3.4
+IND-10530,2026-02-16,Kochi,Home & Kitchen,Credit Card,8435.54,4,0.05,3.3
+IND-10531,2026-06-16,Pune,Groceries,UPI,2198.81,1,0.0,3.0
+IND-10532,2026-04-08,Delhi,Books,UPI,871.4,4,0.05,3.9
+IND-10533,2026-03-02,Delhi,Books,UPI,323.76,1,0.0,4.8
+IND-10534,2026-02-27,Bengaluru,Books,UPI,1146.2,3,0.05,4.2
+IND-10535,2026-05-31,Pune,Home & Kitchen,Debit Card,8310.98,5,0.0,3.9
+IND-10536,2026-02-21,Delhi,Electronics,Debit Card,16028.87,2,0.1,3.7
+IND-10537,2026-01-29,Chennai,Books,UPI,799.57,4,0.2,3.8
+IND-10538,2026-04-14,Delhi,Groceries,Credit Card,1020.79,4,0.0,3.3
+IND-10539,2026-06-28,Pune,Books,UPI,266.84,5,0.1,4.6
+IND-10540,2026-02-02,Mumbai,Home & Kitchen,UPI,5845.34,1,0.1,3.2
+IND-10541,2026-02-15,Ahmedabad,Beauty,Net Banking,1221.68,4,0.0,4.4
+IND-10542,2026-03-26,Mumbai,Groceries,Credit Card,1764.3,5,0.1,4.5
+IND-10543,2026-02-05,Delhi,Beauty,Net Banking,2538.33,4,0.1,4.1
+IND-10544,2026-04-28,Delhi,Beauty,UPI,2508.38,1,0.2,4.7
+IND-10545,2026-02-15,Jaipur,Apparel,UPI,2166.66,5,0.2,3.4
+IND-10546,2026-01-24,Mumbai,Groceries,UPI,809.17,1,0.0,4.7
+IND-10547,2026-02-17,Chennai,Home & Kitchen,Credit Card,6465.45,3,0.05,4.4
+IND-10548,2026-06-17,Pune,Books,Cash on Delivery,1241.81,3,0.05,4.6
+IND-10549,2026-06-18,Pune,Books,UPI,838.63,3,0.0,4.3
+IND-10550,2026-04-02,Kolkata,Beauty,Net Banking,2705.84,3,0.0,4.7
+IND-10551,2026-03-14,Jaipur,Groceries,Net Banking,445.01,1,0.2,5.0
+IND-10552,2026-05-28,Hyderabad,Home & Kitchen,Credit Card,7520.46,3,0.0,3.7
+IND-10553,2026-02-04,Jaipur,Groceries,UPI,347.0,5,0.05,4.6
+IND-10554,2026-04-28,Hyderabad,Beauty,Credit Card,672.2,3,0.15,4.4
+IND-10555,2026-05-03,Kochi,Apparel,UPI,2635.36,2,0.0,3.8
+IND-10556,2026-05-08,Pune,Home & Kitchen,Debit Card,946.9,5,0.05,4.8
+IND-10557,2026-02-09,Ahmedabad,Electronics,Credit Card,4744.3,1,0.2,3.7
+IND-10558,2026-05-09,Jaipur,Beauty,Cash on Delivery,251.43,3,0.05,4.0
+IND-10559,2026-04-21,Ahmedabad,Groceries,Credit Card,1044.45,3,0.0,3.0
+IND-10560,2026-06-07,Jaipur,Groceries,Credit Card,1737.98,3,0.0,3.3
+IND-10561,2026-02-01,Pune,Home & Kitchen,Debit Card,682.19,5,0.2,4.6
+IND-10562,2026-04-21,Mumbai,Groceries,Credit Card,1487.13,3,0.0,3.7
+IND-10563,2026-05-30,Chennai,Beauty,Cash on Delivery,2513.6,5,0.05,3.7
+IND-10564,2026-02-20,Delhi,Home & Kitchen,UPI,1760.81,1,0.0,3.3
+IND-10565,2026-05-14,Jaipur,Home & Kitchen,Cash on Delivery,1589.6,4,0.05,3.9
+IND-10566,2026-01-18,Bengaluru,Electronics,Debit Card,39084.04,3,0.2,4.6
+IND-10567,2026-05-10,Bengaluru,Electronics,Net Banking,37482.8,2,0.05,4.8
+IND-10568,2026-04-20,Bengaluru,Groceries,Credit Card,1254.83,2,0.2,3.0
+IND-10569,2026-02-04,Kolkata,Beauty,Net Banking,2502.8,4,0.0,4.1
+IND-10570,2026-01-12,Pune,Beauty,UPI,505.08,4,0.05,3.8
+IND-10571,2026-05-15,Kochi,Home & Kitchen,Debit Card,3595.3,4,0.15,4.2
+IND-10572,2026-02-13,Chennai,Home & Kitchen,UPI,6376.16,1,0.05,3.8
+IND-10573,2026-03-31,Bengaluru,Groceries,UPI,677.78,3,0.0,3.7
+IND-10574,2026-01-11,Mumbai,Apparel,UPI,3509.32,5,0.15,3.8
+IND-10575,2026-06-23,Mumbai,Electronics,UPI,23927.59,1,0.05,4.1
+IND-10576,2026-04-09,Hyderabad,Groceries,UPI,1688.05,3,0.05,3.9
+IND-10577,2026-06-17,Kochi,Apparel,Net Banking,2358.72,3,0.2,3.8
+IND-10578,2026-01-29,Pune,Apparel,UPI,1971.62,5,0.0,4.6
+IND-10579,2026-02-07,Jaipur,Apparel,Debit Card,1376.76,2,0.0,4.4
+IND-10580,2026-04-20,Delhi,Electronics,UPI,11356.12,3,0.0,3.6
+IND-10581,2026-04-19,Mumbai,Home & Kitchen,Debit Card,6487.08,4,0.05,4.6
+IND-10582,2026-05-23,Jaipur,Beauty,Debit Card,577.0,1,0.0,4.7
+IND-10583,2026-06-17,Delhi,Books,UPI,311.78,5,0.1,3.1
+IND-10584,2026-05-28,Mumbai,Groceries,Debit Card,511.4,5,0.0,4.1
+IND-10585,2026-01-26,Chennai,Groceries,Cash on Delivery,509.46,4,0.1,3.4
+IND-10586,2026-02-25,Kochi,Apparel,Debit Card,3792.43,4,0.0,4.4
+IND-10587,2026-06-14,Kolkata,Electronics,UPI,19436.53,4,0.05,3.3
+IND-10588,2026-04-09,Mumbai,Home & Kitchen,Credit Card,8422.15,4,0.0,4.3
+IND-10589,2026-06-06,Jaipur,Home & Kitchen,Debit Card,1511.41,5,0.1,3.4
+IND-10590,2026-04-12,Jaipur,Electronics,UPI,30275.44,3,0.05,3.9
+IND-10591,2026-01-09,Jaipur,Groceries,Debit Card,1069.9,3,0.05,4.9
+IND-10592,2026-03-27,Kochi,Apparel,UPI,,4,0.15,3.6
+IND-10593,2026-05-29,Bengaluru,Apparel,Debit Card,4000.34,1,0.05,4.7
+IND-10594,2026-04-28,Kochi,Books,UPI,1468.27,5,0.0,5.0
+IND-10595,2026-01-24,Hyderabad,Home & Kitchen,UPI,7470.16,4,0.15,4.7
+IND-10596,2026-02-07,Jaipur,Home & Kitchen,Cash on Delivery,1957.64,4,0.0,3.2
+IND-10597,2026-06-03,Pune,Books,Net Banking,487.04,2,0.0,4.6
+IND-10598,2026-06-26,Ahmedabad,Beauty,Net Banking,2054.2,2,0.05,2.9
+IND-10599,2026-05-16,Kolkata,Books,Cash on Delivery,575.81,3,0.0,3.7
+IND-10600,2026-01-18,Kolkata,Home & Kitchen,UPI,6351.27,4,0.0,4.7
+IND-10001,2026-06-03,Mumbai,Home & Kitchen,Net Banking,4267.8,1,0.1,4.4
+IND-10002,2026-05-04,Ahmedabad,Books,Credit Card,1189.86,3,0.2,3.1
+IND-10003,2026-05-02,Kolkata,Books,UPI,,4,0.05,4.6
+IND-10004,2026-04-06,Chennai,Electronics,Debit Card,33129.58,3,0.05,4.9
+IND-10005,2026-01-05,Chennai,Books,UPI,1452.17,2,0.15,4.1
